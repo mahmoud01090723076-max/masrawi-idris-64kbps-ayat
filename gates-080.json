@@ -120,11 +120,11 @@
   },
   {
    "key": "080015",
-   "dur": 3.951,
+   "dur": 3.87,
    "words": 2,
-   "spw": 1.976,
+   "spw": 1.935,
    "muq": false,
-   "ratio": 1.216
+   "ratio": 1.191
   },
   {
    "key": "080016",
@@ -354,8 +354,8 @@
  "bad_levels": [],
  "bad_size": [],
  "span": 220.75,
- "dur_sum": 220.831,
- "span_diff": 0.081,
+ "dur_sum": 220.75,
+ "span_diff": -0.0,
  "span_tol": 1.138,
  "span_pass": true,
  "pages": [
@@ -369,9 +369,9 @@
   {
    "page": 585,
    "span": 218.49,
-   "covered": 217.96,
+   "covered": 217.88,
    "meta": 218.3,
-   "diff_meta": 0.34
+   "diff_meta": 0.42
   }
  ],
  "blocked_sum": [],
@@ -386,9 +386,9 @@
   },
   {
    "page": 585,
-   "covered": 217.96,
+   "covered": 217.88,
    "meta": 218.3,
-   "diff_meta": 0.34
+   "diff_meta": 0.42
   }
  ],
  "bad_cuts": [],
