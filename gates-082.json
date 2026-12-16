@@ -1,0 +1,209 @@
+{
+ "surah": 82,
+ "n_files": 20,
+ "expected_keys": 20,
+ "missing": [],
+ "extra": [],
+ "median_spw": 1.566,
+ "ratios": [
+  {
+   "key": "082001",
+   "dur": 5.645,
+   "words": 3,
+   "spw": 1.882,
+   "muq": false,
+   "ratio": 1.202
+  },
+  {
+   "key": "082002",
+   "dur": 4.685,
+   "words": 3,
+   "spw": 1.562,
+   "muq": false,
+   "ratio": 0.997
+  },
+  {
+   "key": "082003",
+   "dur": 3.855,
+   "words": 3,
+   "spw": 1.285,
+   "muq": false,
+   "ratio": 0.821
+  },
+  {
+   "key": "082004",
+   "dur": 4.105,
+   "words": 3,
+   "spw": 1.368,
+   "muq": false,
+   "ratio": 0.874
+  },
+  {
+   "key": "082005",
+   "dur": 5.045,
+   "words": 5,
+   "spw": 1.009,
+   "muq": false,
+   "ratio": 0.644
+  },
+  {
+   "key": "082006",
+   "dur": 11.17,
+   "words": 6,
+   "spw": 1.862,
+   "muq": false,
+   "ratio": 1.189
+  },
+  {
+   "key": "082007",
+   "dur": 5.185,
+   "words": 4,
+   "spw": 1.296,
+   "muq": false,
+   "ratio": 0.828
+  },
+  {
+   "key": "082008",
+   "dur": 10.705,
+   "words": 6,
+   "spw": 1.784,
+   "muq": false,
+   "ratio": 1.139
+  },
+  {
+   "key": "082009",
+   "dur": 6.405,
+   "words": 4,
+   "spw": 1.601,
+   "muq": false,
+   "ratio": 1.022
+  },
+  {
+   "key": "082010",
+   "dur": 5.82,
+   "words": 3,
+   "spw": 1.94,
+   "muq": false,
+   "ratio": 1.239
+  },
+  {
+   "key": "082011",
+   "dur": 5.645,
+   "words": 2,
+   "spw": 2.822,
+   "muq": false,
+   "ratio": 1.802
+  },
+  {
+   "key": "082012",
+   "dur": 5.075,
+   "words": 3,
+   "spw": 1.692,
+   "muq": false,
+   "ratio": 1.08
+  },
+  {
+   "key": "082013",
+   "dur": 6.125,
+   "words": 4,
+   "spw": 1.531,
+   "muq": false,
+   "ratio": 0.978
+  },
+  {
+   "key": "082014",
+   "dur": 6.6,
+   "words": 4,
+   "spw": 1.65,
+   "muq": false,
+   "ratio": 1.054
+  },
+  {
+   "key": "082015",
+   "dur": 5.51,
+   "words": 3,
+   "spw": 1.837,
+   "muq": false,
+   "ratio": 1.173
+  },
+  {
+   "key": "082016",
+   "dur": 6.265,
+   "words": 4,
+   "spw": 1.566,
+   "muq": false,
+   "ratio": 1.0
+  },
+  {
+   "key": "082017",
+   "dur": 5.855,
+   "words": 5,
+   "spw": 1.171,
+   "muq": false,
+   "ratio": 0.748
+  },
+  {
+   "key": "082018",
+   "dur": 8.61,
+   "words": 6,
+   "spw": 1.435,
+   "muq": false,
+   "ratio": 0.916
+  },
+  {
+   "key": "082019",
+   "dur": 11.12,
+   "words": 9,
+   "spw": 1.236,
+   "muq": false,
+   "ratio": 0.789
+  }
+ ],
+ "blocked_short": [],
+ "review_long": [
+  "082011"
+ ],
+ "blocked_skip": [],
+ "low_self": [],
+ "sim_flags": [],
+ "bad_levels": [],
+ "bad_size": [],
+ "span": 128.43,
+ "dur_sum": 128.43,
+ "span_diff": 0.0,
+ "span_tol": 0.54,
+ "span_pass": true,
+ "pages": [
+  {
+   "page": 587,
+   "span": 177.06,
+   "covered": 128.39,
+   "meta": 176.91,
+   "diff_meta": 48.52
+  }
+ ],
+ "blocked_sum": [],
+ "holes": [],
+ "blocked_holes": [],
+ "edge_pages": [
+  {
+   "page": 587,
+   "covered": 128.39,
+   "meta": 176.91,
+   "diff_meta": 48.52
+  },
+  {
+   "page": 587,
+   "covered": 128.39,
+   "meta": 176.91,
+   "diff_meta": 48.52
+  }
+ ],
+ "bad_cuts": [],
+ "cut_db_max": -15.8,
+ "end_basmalah_in_last": null,
+ "waived_short": [
+  "082005"
+ ],
+ "pass": true
+}
