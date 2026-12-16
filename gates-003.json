@@ -1815,6 +1815,22 @@
   }
  ],
  "blocked_sum": [],
+ "holes": [],
+ "blocked_holes": [],
+ "edge_pages": [
+  {
+   "page": 50,
+   "covered": 244.7,
+   "meta": 244.69,
+   "diff_meta": 0.01
+  },
+  {
+   "page": 76,
+   "covered": 192.26,
+   "meta": 192.38,
+   "diff_meta": 0.12
+  }
+ ],
  "bad_cuts": [],
  "cut_db_max": -15.3,
  "waived_short": [],
