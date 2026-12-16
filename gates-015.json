@@ -296,19 +296,19 @@
   },
   {
    "key": "015037",
-   "dur": 3.51,
+   "dur": 7.57,
    "words": 4,
-   "spw": 0.877,
+   "spw": 1.893,
    "muq": false,
-   "ratio": 0.531
+   "ratio": 1.145
   },
   {
    "key": "015038",
-   "dur": 9.09,
+   "dur": 5.03,
    "words": 4,
-   "spw": 2.272,
+   "spw": 1.258,
    "muq": false,
-   "ratio": 1.374
+   "ratio": 0.761
   },
   {
    "key": "015039",
@@ -799,9 +799,7 @@
    "ratio": 0.574
   }
  ],
- "blocked_short": [
-  "015037"
- ],
+ "blocked_short": [],
  "review_long": [
   "015073",
   "015076",
@@ -878,13 +876,10 @@
    "diff_meta": 105.45
   }
  ],
- "bad_cuts": [
-  "015037",
-  "015038"
- ],
- "cut_db_max": -14.9,
+ "bad_cuts": [],
+ "cut_db_max": -15.0,
  "waived_short": [
   "015099"
  ],
- "pass": false
+ "pass": true
 }
