@@ -1,0 +1,284 @@
+{
+ "surah": 72,
+ "n_files": 29,
+ "expected_keys": 29,
+ "missing": [],
+ "extra": [],
+ "median_spw": 1.273,
+ "ratios": [
+  {
+   "key": "072001",
+   "dur": 13.71,
+   "words": 13,
+   "spw": 1.055,
+   "muq": false,
+   "ratio": 0.829
+  },
+  {
+   "key": "072002",
+   "dur": 12.32,
+   "words": 9,
+   "spw": 1.369,
+   "muq": false,
+   "ratio": 1.075
+  },
+  {
+   "key": "072003",
+   "dur": 10.6,
+   "words": 9,
+   "spw": 1.178,
+   "muq": false,
+   "ratio": 0.925
+  },
+  {
+   "key": "072004",
+   "dur": 7.85,
+   "words": 7,
+   "spw": 1.121,
+   "muq": false,
+   "ratio": 0.881
+  },
+  {
+   "key": "072005",
+   "dur": 13.105,
+   "words": 10,
+   "spw": 1.31,
+   "muq": false,
+   "ratio": 1.029
+  },
+  {
+   "key": "072006",
+   "dur": 14.145,
+   "words": 11,
+   "spw": 1.286,
+   "muq": false,
+   "ratio": 1.01
+  },
+  {
+   "key": "072007",
+   "dur": 10.34,
+   "words": 9,
+   "spw": 1.149,
+   "muq": false,
+   "ratio": 0.903
+  },
+  {
+   "key": "072008",
+   "dur": 12.495,
+   "words": 8,
+   "spw": 1.562,
+   "muq": false,
+   "ratio": 1.227
+  },
+  {
+   "key": "072009",
+   "dur": 14.435,
+   "words": 13,
+   "spw": 1.11,
+   "muq": false,
+   "ratio": 0.872
+  },
+  {
+   "key": "072010",
+   "dur": 13.54,
+   "words": 13,
+   "spw": 1.042,
+   "muq": false,
+   "ratio": 0.819
+  },
+  {
+   "key": "072011",
+   "dur": 11.455,
+   "words": 9,
+   "spw": 1.273,
+   "muq": false,
+   "ratio": 1.0
+  },
+  {
+   "key": "072012",
+   "dur": 14.71,
+   "words": 11,
+   "spw": 1.337,
+   "muq": false,
+   "ratio": 1.05
+  },
+  {
+   "key": "072013",
+   "dur": 17.305,
+   "words": 14,
+   "spw": 1.236,
+   "muq": false,
+   "ratio": 0.971
+  },
+  {
+   "key": "072014",
+   "dur": 14.55,
+   "words": 10,
+   "spw": 1.455,
+   "muq": false,
+   "ratio": 1.143
+  },
+  {
+   "key": "072015",
+   "dur": 8.66,
+   "words": 5,
+   "spw": 1.732,
+   "muq": false,
+   "ratio": 1.361
+  },
+  {
+   "key": "072016",
+   "dur": 9.75,
+   "words": 7,
+   "spw": 1.393,
+   "muq": false,
+   "ratio": 1.094
+  },
+  {
+   "key": "072017",
+   "dur": 13.99,
+   "words": 10,
+   "spw": 1.399,
+   "muq": false,
+   "ratio": 1.099
+  },
+  {
+   "key": "072018",
+   "dur": 9.155,
+   "words": 8,
+   "spw": 1.144,
+   "muq": false,
+   "ratio": 0.899
+  },
+  {
+   "key": "072019",
+   "dur": 11.885,
+   "words": 10,
+   "spw": 1.188,
+   "muq": false,
+   "ratio": 0.933
+  },
+  {
+   "key": "072020",
+   "dur": 11.815,
+   "words": 8,
+   "spw": 1.477,
+   "muq": false,
+   "ratio": 1.16
+  },
+  {
+   "key": "072021",
+   "dur": 9.035,
+   "words": 8,
+   "spw": 1.129,
+   "muq": false,
+   "ratio": 0.887
+  },
+  {
+   "key": "072022",
+   "dur": 13.26,
+   "words": 12,
+   "spw": 1.105,
+   "muq": false,
+   "ratio": 0.868
+  },
+  {
+   "key": "072023",
+   "dur": 20.56,
+   "words": 16,
+   "spw": 1.285,
+   "muq": false,
+   "ratio": 1.009
+  },
+  {
+   "key": "072024",
+   "dur": 14.295,
+   "words": 11,
+   "spw": 1.3,
+   "muq": false,
+   "ratio": 1.021
+  },
+  {
+   "key": "072025",
+   "dur": 10.925,
+   "words": 11,
+   "spw": 0.993,
+   "muq": false,
+   "ratio": 0.78
+  },
+  {
+   "key": "072026",
+   "dur": 9.66,
+   "words": 7,
+   "spw": 1.38,
+   "muq": false,
+   "ratio": 1.084
+  },
+  {
+   "key": "072027",
+   "dur": 13.7,
+   "words": 13,
+   "spw": 1.054,
+   "muq": false,
+   "ratio": 0.828
+  },
+  {
+   "key": "072028",
+   "dur": 13.41,
+   "words": 13,
+   "spw": 1.032,
+   "muq": false,
+   "ratio": 0.811
+  }
+ ],
+ "blocked_short": [],
+ "review_long": [],
+ "blocked_skip": [],
+ "low_self": [],
+ "sim_flags": [],
+ "bad_levels": [],
+ "bad_size": [],
+ "span": 356.08,
+ "dur_sum": 356.08,
+ "span_diff": 0.0,
+ "span_tol": 0.774,
+ "span_pass": true,
+ "pages": [
+  {
+   "page": 572,
+   "span": 171.28,
+   "covered": 171.28,
+   "meta": 171.14,
+   "diff_meta": 0.15
+  },
+  {
+   "page": 573,
+   "span": 186.1,
+   "covered": 184.76,
+   "meta": 185.94,
+   "diff_meta": 1.18
+  }
+ ],
+ "blocked_sum": [],
+ "holes": [],
+ "blocked_holes": [],
+ "edge_pages": [
+  {
+   "page": 572,
+   "covered": 171.28,
+   "meta": 171.14,
+   "diff_meta": 0.15
+  },
+  {
+   "page": 573,
+   "covered": 184.76,
+   "meta": 185.94,
+   "diff_meta": 1.18
+  }
+ ],
+ "bad_cuts": [],
+ "cut_db_max": -23.3,
+ "end_basmalah_in_last": null,
+ "waived_short": [],
+ "pass": true
+}
