@@ -1,0 +1,182 @@
+{
+ "surah": 91,
+ "n_files": 16,
+ "expected_keys": 16,
+ "missing": [],
+ "extra": [],
+ "median_spw": 1.303,
+ "ratios": [
+  {
+   "key": "091001",
+   "dur": 3.78,
+   "words": 2,
+   "spw": 1.89,
+   "muq": false,
+   "ratio": 1.45
+  },
+  {
+   "key": "091002",
+   "dur": 3.445,
+   "words": 3,
+   "spw": 1.148,
+   "muq": false,
+   "ratio": 0.881
+  },
+  {
+   "key": "091003",
+   "dur": 4.85,
+   "words": 3,
+   "spw": 1.617,
+   "muq": false,
+   "ratio": 1.241
+  },
+  {
+   "key": "091004",
+   "dur": 3.91,
+   "words": 3,
+   "spw": 1.303,
+   "muq": false,
+   "ratio": 1.0
+  },
+  {
+   "key": "091005",
+   "dur": 4.86,
+   "words": 3,
+   "spw": 1.62,
+   "muq": false,
+   "ratio": 1.243
+  },
+  {
+   "key": "091006",
+   "dur": 2.99,
+   "words": 3,
+   "spw": 0.997,
+   "muq": false,
+   "ratio": 0.765
+  },
+  {
+   "key": "091007",
+   "dur": 3.7,
+   "words": 3,
+   "spw": 1.233,
+   "muq": false,
+   "ratio": 0.946
+  },
+  {
+   "key": "091008",
+   "dur": 6.41,
+   "words": 3,
+   "spw": 2.137,
+   "muq": false,
+   "ratio": 1.64
+  },
+  {
+   "key": "091009",
+   "dur": 4.6,
+   "words": 4,
+   "spw": 1.15,
+   "muq": false,
+   "ratio": 0.883
+  },
+  {
+   "key": "091010",
+   "dur": 5.375,
+   "words": 4,
+   "spw": 1.344,
+   "muq": false,
+   "ratio": 1.031
+  },
+  {
+   "key": "091011",
+   "dur": 3.645,
+   "words": 3,
+   "spw": 1.215,
+   "muq": false,
+   "ratio": 0.932
+  },
+  {
+   "key": "091012",
+   "dur": 4.78,
+   "words": 3,
+   "spw": 1.593,
+   "muq": false,
+   "ratio": 1.223
+  },
+  {
+   "key": "091013",
+   "dur": 6.93,
+   "words": 7,
+   "spw": 0.99,
+   "muq": false,
+   "ratio": 0.76
+  },
+  {
+   "key": "091014",
+   "dur": 13.42,
+   "words": 7,
+   "spw": 1.917,
+   "muq": false,
+   "ratio": 1.471
+  },
+  {
+   "key": "091015",
+   "dur": 2.83,
+   "words": 3,
+   "spw": 0.943,
+   "muq": false,
+   "ratio": 0.724
+  }
+ ],
+ "blocked_short": [],
+ "review_long": [
+  "091008"
+ ],
+ "blocked_skip": [],
+ "low_self": [],
+ "sim_flags": [],
+ "bad_levels": [],
+ "bad_size": [],
+ "span": 80.81,
+ "dur_sum": 80.805,
+ "span_diff": -0.005,
+ "span_tol": 0.436,
+ "span_pass": true,
+ "pages": [
+  {
+   "page": 594,
+   "span": 151.98,
+   "covered": 1.29,
+   "meta": 151.85,
+   "diff_meta": 150.56
+  },
+  {
+   "page": 595,
+   "span": 150.75,
+   "covered": 79.52,
+   "meta": 150.62,
+   "diff_meta": 71.1
+  }
+ ],
+ "blocked_sum": [],
+ "holes": [],
+ "blocked_holes": [],
+ "edge_pages": [
+  {
+   "page": 594,
+   "covered": 1.29,
+   "meta": 151.85,
+   "diff_meta": 150.56
+  },
+  {
+   "page": 595,
+   "covered": 79.52,
+   "meta": 150.62,
+   "diff_meta": 71.1
+  }
+ ],
+ "bad_cuts": [],
+ "cut_db_max": -19.2,
+ "end_basmalah_in_last": null,
+ "waived_short": [],
+ "pass": true
+}
