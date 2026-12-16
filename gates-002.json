@@ -128,19 +128,19 @@
   },
   {
    "key": "002016",
-   "dur": 14.93,
+   "dur": 14.227,
    "words": 11,
-   "spw": 1.357,
+   "spw": 1.293,
    "muq": false,
-   "ratio": 0.853
+   "ratio": 0.813
   },
   {
    "key": "002017",
-   "dur": 24.27,
+   "dur": 24.973,
    "words": 17,
-   "spw": 1.428,
+   "spw": 1.469,
    "muq": false,
-   "ratio": 0.898
+   "ratio": 0.924
   },
   {
    "key": "002018",
@@ -2648,6 +2648,8 @@
   }
  ],
  "blocked_sum": [],
+ "holes": [],
+ "blocked_holes": [],
  "edge_pages": [
   {
    "page": 2,
