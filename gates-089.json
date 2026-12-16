@@ -32,11 +32,11 @@
   },
   {
    "key": "089004",
-   "dur": 3.1,
+   "dur": 3.04,
    "words": 3,
-   "spw": 1.033,
+   "spw": 1.013,
    "muq": false,
-   "ratio": 0.709
+   "ratio": 0.695
   },
   {
    "key": "089005",
@@ -257,8 +257,8 @@
  "bad_levels": [],
  "bad_size": [],
  "span": 194.65,
- "dur_sum": 194.715,
- "span_diff": 0.065,
+ "dur_sum": 194.655,
+ "span_diff": 0.005,
  "span_tol": 0.826,
  "span_pass": true,
  "pages": [
@@ -272,9 +272,9 @@
   {
    "page": 593,
    "span": 152.4,
-   "covered": 152.46,
+   "covered": 152.4,
    "meta": 152.27,
-   "diff_meta": 0.19
+   "diff_meta": 0.13
   },
   {
    "page": 594,
