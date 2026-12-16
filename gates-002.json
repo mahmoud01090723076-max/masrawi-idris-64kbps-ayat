@@ -2648,6 +2648,20 @@
   }
  ],
  "blocked_sum": [],
+ "edge_pages": [
+  {
+   "page": 2,
+   "covered": 68.49,
+   "meta": 68.54,
+   "diff_meta": 0.05
+  },
+  {
+   "page": 49,
+   "covered": 209.03,
+   "meta": 209.4,
+   "diff_meta": 0.37
+  }
+ ],
  "bad_cuts": [],
  "cut_db_max": -15.6,
  "waived_short": [],
