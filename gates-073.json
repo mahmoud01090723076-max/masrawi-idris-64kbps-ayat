@@ -1,0 +1,224 @@
+{
+ "surah": 73,
+ "n_files": 21,
+ "expected_keys": 21,
+ "missing": [],
+ "extra": [],
+ "median_spw": 1.413,
+ "ratios": [
+  {
+   "key": "073001",
+   "dur": 6.24,
+   "words": 2,
+   "spw": 3.12,
+   "muq": false,
+   "ratio": 2.208
+  },
+  {
+   "key": "073002",
+   "dur": 3.03,
+   "words": 4,
+   "spw": 0.757,
+   "muq": false,
+   "ratio": 0.536
+  },
+  {
+   "key": "073003",
+   "dur": 6.62,
+   "words": 5,
+   "spw": 1.324,
+   "muq": false,
+   "ratio": 0.937
+  },
+  {
+   "key": "073004",
+   "dur": 7.31,
+   "words": 6,
+   "spw": 1.218,
+   "muq": false,
+   "ratio": 0.862
+  },
+  {
+   "key": "073005",
+   "dur": 6.5,
+   "words": 5,
+   "spw": 1.3,
+   "muq": false,
+   "ratio": 0.92
+  },
+  {
+   "key": "073006",
+   "dur": 9.31,
+   "words": 8,
+   "spw": 1.164,
+   "muq": false,
+   "ratio": 0.824
+  },
+  {
+   "key": "073007",
+   "dur": 7.85,
+   "words": 6,
+   "spw": 1.308,
+   "muq": false,
+   "ratio": 0.926
+  },
+  {
+   "key": "073008",
+   "dur": 6.52,
+   "words": 6,
+   "spw": 1.087,
+   "muq": false,
+   "ratio": 0.769
+  },
+  {
+   "key": "073009",
+   "dur": 12.23,
+   "words": 9,
+   "spw": 1.359,
+   "muq": false,
+   "ratio": 0.962
+  },
+  {
+   "key": "073010",
+   "dur": 9.89,
+   "words": 7,
+   "spw": 1.413,
+   "muq": false,
+   "ratio": 1.0
+  },
+  {
+   "key": "073011",
+   "dur": 9.39,
+   "words": 6,
+   "spw": 1.565,
+   "muq": false,
+   "ratio": 1.108
+  },
+  {
+   "key": "073012",
+   "dur": 7.57,
+   "words": 4,
+   "spw": 1.893,
+   "muq": false,
+   "ratio": 1.34
+  },
+  {
+   "key": "073013",
+   "dur": 7.08,
+   "words": 5,
+   "spw": 1.416,
+   "muq": false,
+   "ratio": 1.002
+  },
+  {
+   "key": "073014",
+   "dur": 10.41,
+   "words": 8,
+   "spw": 1.301,
+   "muq": false,
+   "ratio": 0.921
+  },
+  {
+   "key": "073015",
+   "dur": 20.04,
+   "words": 11,
+   "spw": 1.822,
+   "muq": false,
+   "ratio": 1.289
+  },
+  {
+   "key": "073016",
+   "dur": 8.52,
+   "words": 6,
+   "spw": 1.42,
+   "muq": false,
+   "ratio": 1.005
+  },
+  {
+   "key": "073017",
+   "dur": 11.93,
+   "words": 8,
+   "spw": 1.491,
+   "muq": false,
+   "ratio": 1.055
+  },
+  {
+   "key": "073018",
+   "dur": 10.63,
+   "words": 6,
+   "spw": 1.772,
+   "muq": false,
+   "ratio": 1.254
+  },
+  {
+   "key": "073019",
+   "dur": 13.55,
+   "words": 9,
+   "spw": 1.506,
+   "muq": false,
+   "ratio": 1.066
+  },
+  {
+   "key": "073020",
+   "dur": 101.75,
+   "words": 78,
+   "spw": 1.304,
+   "muq": false,
+   "ratio": 0.923
+  }
+ ],
+ "blocked_short": [],
+ "review_long": [
+  "073001"
+ ],
+ "blocked_skip": [],
+ "low_self": [],
+ "sim_flags": [],
+ "bad_levels": [],
+ "bad_size": [],
+ "span": 281.475,
+ "dur_sum": 281.475,
+ "span_diff": 0.0,
+ "span_tol": 0.566,
+ "span_pass": true,
+ "pages": [
+  {
+   "page": 574,
+   "span": 179.54,
+   "covered": 179.54,
+   "meta": 179.39,
+   "diff_meta": 0.15
+  },
+  {
+   "page": 575,
+   "span": 187.51,
+   "covered": 101.86,
+   "meta": 187.35,
+   "diff_meta": 85.49
+  }
+ ],
+ "blocked_sum": [],
+ "holes": [],
+ "blocked_holes": [],
+ "edge_pages": [
+  {
+   "page": 574,
+   "covered": 179.54,
+   "meta": 179.39,
+   "diff_meta": 0.15
+  },
+  {
+   "page": 575,
+   "covered": 101.86,
+   "meta": 187.35,
+   "diff_meta": 85.49
+  }
+ ],
+ "bad_cuts": [],
+ "cut_db_max": -17.7,
+ "end_basmalah_in_last": null,
+ "waived_short": [
+  "073002"
+ ],
+ "pass": true
+}
