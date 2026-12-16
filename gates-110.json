@@ -1,0 +1,77 @@
+{
+ "surah": 110,
+ "n_files": 4,
+ "expected_keys": 4,
+ "missing": [],
+ "extra": [],
+ "median_spw": 1.159,
+ "ratios": [
+  {
+   "key": "110001",
+   "dur": 5.19,
+   "words": 5,
+   "spw": 1.038,
+   "muq": false,
+   "ratio": 0.896
+  },
+  {
+   "key": "110002",
+   "dur": 8.11,
+   "words": 7,
+   "spw": 1.159,
+   "muq": false,
+   "ratio": 1.0
+  },
+  {
+   "key": "110003",
+   "dur": 9.42,
+   "words": 7,
+   "spw": 1.346,
+   "muq": false,
+   "ratio": 1.161
+  }
+ ],
+ "blocked_short": [],
+ "review_long": [],
+ "blocked_skip": [],
+ "low_self": [],
+ "sim_flags": [],
+ "bad_levels": [],
+ "bad_size": [],
+ "span": 27.85,
+ "dur_sum": 27.85,
+ "span_diff": 0.0,
+ "span_tol": 0.124,
+ "span_pass": true,
+ "pages": [
+  {
+   "page": 603,
+   "span": 103.21,
+   "covered": 27.85,
+   "meta": 103.12,
+   "diff_meta": 75.27
+  }
+ ],
+ "blocked_sum": [],
+ "holes": [],
+ "blocked_holes": [],
+ "edge_pages": [
+  {
+   "page": 603,
+   "covered": 27.85,
+   "meta": 103.12,
+   "diff_meta": 75.27
+  },
+  {
+   "page": 603,
+   "covered": 27.85,
+   "meta": 103.12,
+   "diff_meta": 75.27
+  }
+ ],
+ "bad_cuts": [],
+ "cut_db_max": -17.2,
+ "end_basmalah_in_last": null,
+ "waived_short": [],
+ "pass": true
+}
