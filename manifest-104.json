@@ -1,0 +1,233 @@
+{
+ "surah": 104,
+ "pages": [
+  600,
+  601,
+  602
+ ],
+ "total_audio": 321.57,
+ "repaired": [],
+ "page_spans": {
+  "600": [
+   0.0,
+   115.827
+  ],
+  "601": [
+   115.827,
+   223.112
+  ],
+  "602": [
+   223.112,
+   321.567
+  ]
+ },
+ "page_overlaps": {},
+ "files": [
+  {
+   "key": "104000",
+   "kind": "basmalah",
+   "start": 137.115,
+   "end": 141.91,
+   "dur": 4.795,
+   "lufs": -19.01,
+   "tp": -10.05,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 39123,
+   "cut_db_start": -23.7,
+   "cut_db_end": -16.8,
+   "asr_coverage": null,
+   "asr": "بس ملاه الرحمن الرحيم"
+  },
+  {
+   "key": "104001",
+   "kind": "ayah",
+   "start": 141.91,
+   "end": 146.515,
+   "dur": 4.605,
+   "lufs": -18.98,
+   "tp": -8.49,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 37660,
+   "cut_db_start": -16.8,
+   "cut_db_end": -24.6,
+   "asr_coverage": [
+    3,
+    4
+   ],
+   "asr": "ويل اللقل له مزة اللمزة",
+   "expected": "وَيۡلࣱ لِّكُلِّ هُمَزَةࣲ لُّمَزَةٍ"
+  },
+  {
+   "key": "104002",
+   "kind": "ayah",
+   "start": 146.515,
+   "end": 151.75,
+   "dur": 5.235,
+   "lufs": -19.0,
+   "tp": -10.43,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 42675,
+   "cut_db_start": -24.6,
+   "cut_db_end": -24.2,
+   "asr_coverage": [
+    4,
+    4
+   ],
+   "asr": "الذي جمم عماله عدده",
+   "expected": "ٱلَّذِي جَمَعَ مَالࣰا وَعَدَّدَهُۥ"
+  },
+  {
+   "key": "104003",
+   "kind": "ayah",
+   "start": 151.75,
+   "end": 158.53,
+   "dur": 6.78,
+   "lufs": -18.99,
+   "tp": -8.45,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 55005,
+   "cut_db_start": -24.2,
+   "cut_db_end": -42.6,
+   "asr_coverage": [
+    4,
+    4
+   ],
+   "asr": "يحصب أن ماله اخلده كنا",
+   "expected": "يَحۡسَبُ أَنَّ مَالَهُۥٓ أَخۡلَدَهُۥ"
+  },
+  {
+   "key": "104004",
+   "kind": "ayah",
+   "start": 158.53,
+   "end": 162.825,
+   "dur": 4.295,
+   "lufs": -19.02,
+   "tp": -10.47,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 35152,
+   "cut_db_start": -42.6,
+   "cut_db_end": -25.3,
+   "asr_coverage": [
+    4,
+    4
+   ],
+   "asr": "لا ينبذن في الحطمه",
+   "expected": "كَلَّا لَيُنۢبَذَنَّ فِي ٱلۡحُطَمَةِ"
+  },
+  {
+   "key": "104005",
+   "kind": "ayah",
+   "start": 162.825,
+   "end": 168.41,
+   "dur": 5.585,
+   "lufs": -19.03,
+   "tp": -9.3,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 45392,
+   "cut_db_start": -25.3,
+   "cut_db_end": -41.3,
+   "asr_coverage": [
+    3,
+    4
+   ],
+   "asr": "وما أذريك مالحطمه نو",
+   "expected": "وَمَآ أَدۡرَىٰكَ مَا ٱلۡحُطَمَةُ"
+  },
+  {
+   "key": "104006",
+   "kind": "ayah",
+   "start": 168.41,
+   "end": 171.14,
+   "dur": 2.73,
+   "lufs": -19.0,
+   "tp": -11.39,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 22613,
+   "cut_db_start": -41.3,
+   "cut_db_end": -27.6,
+   "asr_coverage": [
+    1,
+    3
+   ],
+   "asr": "الله ينوق ذه",
+   "expected": "نَارُ ٱللَّهِ ٱلۡمُوقَدَةُ"
+  },
+  {
+   "key": "104007",
+   "kind": "ayah",
+   "start": 171.14,
+   "end": 176.64,
+   "dur": 5.5,
+   "lufs": -19.0,
+   "tp": -9.33,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 44765,
+   "cut_db_start": -27.6,
+   "cut_db_end": -43.1,
+   "asr_coverage": [
+    4,
+    4
+   ],
+   "asr": "التي تقلع على الأفئده",
+   "expected": "ٱلَّتِي تَطَّلِعُ عَلَى ٱلۡأَفۡـِٔدَةِ"
+  },
+  {
+   "key": "104008",
+   "kind": "ayah",
+   "start": 176.64,
+   "end": 180.92,
+   "dur": 4.28,
+   "lufs": -18.98,
+   "tp": -11.79,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 34943,
+   "cut_db_start": -43.1,
+   "cut_db_end": -28.5,
+   "asr_coverage": [
+    3,
+    3
+   ],
+   "asr": "إنها عليهم صده",
+   "expected": "إِنَّهَا عَلَيۡهِم مُّؤۡصَدَةࣱ"
+  },
+  {
+   "key": "104009",
+   "kind": "ayah",
+   "start": 180.92,
+   "end": 185.4,
+   "dur": 4.48,
+   "lufs": -19.0,
+   "tp": -9.69,
+   "lra": 0.0,
+   "clip": 0,
+   "norm_type": "gain",
+   "size": 36615,
+   "cut_db_start": -28.5,
+   "cut_db_end": -22.2,
+   "asr_coverage": [
+    2,
+    3
+   ],
+   "asr": "في عمود",
+   "expected": "فِي عَمَدࣲ مُّمَدَّدَةِۭ"
+  }
+ ]
+}
