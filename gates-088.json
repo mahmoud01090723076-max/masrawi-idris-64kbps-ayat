@@ -1,0 +1,268 @@
+{
+ "surah": 88,
+ "n_files": 27,
+ "expected_keys": 27,
+ "missing": [],
+ "extra": [],
+ "median_spw": 1.358,
+ "ratios": [
+  {
+   "key": "088001",
+   "dur": 4.775,
+   "words": 4,
+   "spw": 1.194,
+   "muq": false,
+   "ratio": 0.879
+  },
+  {
+   "key": "088002",
+   "dur": 5.61,
+   "words": 3,
+   "spw": 1.87,
+   "muq": false,
+   "ratio": 1.377
+  },
+  {
+   "key": "088003",
+   "dur": 4.13,
+   "words": 2,
+   "spw": 2.065,
+   "muq": false,
+   "ratio": 1.521
+  },
+  {
+   "key": "088004",
+   "dur": 3.5,
+   "words": 3,
+   "spw": 1.167,
+   "muq": false,
+   "ratio": 0.859
+  },
+  {
+   "key": "088005",
+   "dur": 3.91,
+   "words": 4,
+   "spw": 0.978,
+   "muq": false,
+   "ratio": 0.72
+  },
+  {
+   "key": "088006",
+   "dur": 6.01,
+   "words": 6,
+   "spw": 1.002,
+   "muq": false,
+   "ratio": 0.738
+  },
+  {
+   "key": "088007",
+   "dur": 6.13,
+   "words": 6,
+   "spw": 1.022,
+   "muq": false,
+   "ratio": 0.753
+  },
+  {
+   "key": "088008",
+   "dur": 6.615,
+   "words": 3,
+   "spw": 2.205,
+   "muq": false,
+   "ratio": 1.624
+  },
+  {
+   "key": "088009",
+   "dur": 2.49,
+   "words": 2,
+   "spw": 1.245,
+   "muq": false,
+   "ratio": 0.917
+  },
+  {
+   "key": "088010",
+   "dur": 4.075,
+   "words": 3,
+   "spw": 1.358,
+   "muq": false,
+   "ratio": 1.0
+  },
+  {
+   "key": "088011",
+   "dur": 5.125,
+   "words": 4,
+   "spw": 1.281,
+   "muq": false,
+   "ratio": 0.943
+  },
+  {
+   "key": "088012",
+   "dur": 3.785,
+   "words": 3,
+   "spw": 1.262,
+   "muq": false,
+   "ratio": 0.929
+  },
+  {
+   "key": "088013",
+   "dur": 4.75,
+   "words": 3,
+   "spw": 1.583,
+   "muq": false,
+   "ratio": 1.166
+  },
+  {
+   "key": "088014",
+   "dur": 4.51,
+   "words": 2,
+   "spw": 2.255,
+   "muq": false,
+   "ratio": 1.661
+  },
+  {
+   "key": "088015",
+   "dur": 4.45,
+   "words": 2,
+   "spw": 2.225,
+   "muq": false,
+   "ratio": 1.638
+  },
+  {
+   "key": "088016",
+   "dur": 3.49,
+   "words": 2,
+   "spw": 1.745,
+   "muq": false,
+   "ratio": 1.285
+  },
+  {
+   "key": "088017",
+   "dur": 6.34,
+   "words": 6,
+   "spw": 1.057,
+   "muq": false,
+   "ratio": 0.778
+  },
+  {
+   "key": "088018",
+   "dur": 4.94,
+   "words": 4,
+   "spw": 1.235,
+   "muq": false,
+   "ratio": 0.909
+  },
+  {
+   "key": "088019",
+   "dur": 4.3,
+   "words": 4,
+   "spw": 1.075,
+   "muq": false,
+   "ratio": 0.792
+  },
+  {
+   "key": "088020",
+   "dur": 4.255,
+   "words": 4,
+   "spw": 1.064,
+   "muq": false,
+   "ratio": 0.784
+  },
+  {
+   "key": "088021",
+   "dur": 8.335,
+   "words": 4,
+   "spw": 2.084,
+   "muq": false,
+   "ratio": 1.535
+  },
+  {
+   "key": "088022",
+   "dur": 4.63,
+   "words": 3,
+   "spw": 1.543,
+   "muq": false,
+   "ratio": 1.136
+  },
+  {
+   "key": "088023",
+   "dur": 5.13,
+   "words": 4,
+   "spw": 1.282,
+   "muq": false,
+   "ratio": 0.944
+  },
+  {
+   "key": "088024",
+   "dur": 5.5,
+   "words": 4,
+   "spw": 1.375,
+   "muq": false,
+   "ratio": 1.013
+  },
+  {
+   "key": "088025",
+   "dur": 5.8,
+   "words": 3,
+   "spw": 1.933,
+   "muq": false,
+   "ratio": 1.423
+  },
+  {
+   "key": "088026",
+   "dur": 6.3,
+   "words": 4,
+   "spw": 1.575,
+   "muq": false,
+   "ratio": 1.16
+  }
+ ],
+ "blocked_short": [],
+ "review_long": [
+  "088008",
+  "088014",
+  "088015"
+ ],
+ "blocked_skip": [],
+ "low_self": [],
+ "sim_flags": [],
+ "bad_levels": [],
+ "bad_size": [],
+ "span": 132.24,
+ "dur_sum": 132.24,
+ "span_diff": -0.0,
+ "span_tol": 0.722,
+ "span_pass": true,
+ "pages": [
+  {
+   "page": 592,
+   "span": 152.5,
+   "covered": 132.24,
+   "meta": 152.37,
+   "diff_meta": 20.13
+  }
+ ],
+ "blocked_sum": [],
+ "holes": [],
+ "blocked_holes": [],
+ "edge_pages": [
+  {
+   "page": 592,
+   "covered": 132.24,
+   "meta": 152.37,
+   "diff_meta": 20.13
+  },
+  {
+   "page": 592,
+   "covered": 132.24,
+   "meta": 152.37,
+   "diff_meta": 20.13
+  }
+ ],
+ "bad_cuts": [
+  "088024",
+  "088025"
+ ],
+ "cut_db_max": -10.6,
+ "end_basmalah_in_last": null,
+ "waived_short": [],
+ "pass": true
+}
